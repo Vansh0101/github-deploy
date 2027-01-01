@@ -1,7 +1,7 @@
-name: sequential jobs
+name: sequential workflow
 on:    
  workflow_run:
-        workflows: [second-workflow.yml]
+        workflows: [second workflow]
         types:
             - completed
 jobs:
