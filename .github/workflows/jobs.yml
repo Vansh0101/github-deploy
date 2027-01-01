@@ -1,5 +1,9 @@
 name: sequential jobs
-on: push
+on: 
+    workflow_run:
+        workflows: [second-workflow.yml]
+        types:
+            - completed
 jobs:
     validate-html:
         runs-on: ubuntu-latest
